@@ -7,8 +7,8 @@ Remote Support Bot provides all end users (internal users seeking help from a ce
 - Escalate to a group chat that connects them immediately with an expert
 - All the requests raised or created by end users will get routed to a specific/central channel which allows the members of the channel an easy interface (a bot within their teams/channel) that:
 - Enables them to see in real-time all incoming requests with associated details
-- Ability to start an instant chat message with the requesters
-- Ability to receive and act upon an incoming Teams group chat from the remote requesters
+- Ability to start an instant chat message with the requester
+- Ability to receive and act upon an incoming Teams group chat from the remote requester
 - Ability to manage incoming requests within the central team (lightweight ticketing)
 - Manage the list of experts who will be on-call to receive incoming Teams group chat requests
 
@@ -20,7 +20,7 @@ An end-user interacting in Remote Support:
 
 ### End User Commands :
 
-- *New Request:* An End User will be able to raise a new ticket using NewRequest Command. Once request is submitted, user will be able to withdraw,edit the same ticket also a card with request details is sent in the team which is configured as the SME team.
+- *New Request:* An End User will be able to raise a new ticket using New request Command. Once request is submitted, user will be able to withdraw,edit the same ticket also a card with request details is sent in the team which is configured as the SME team.
 
 ![New-request](/Images/new-request.PNG)
 
