@@ -16,23 +16,23 @@ Remote Support Bot provides all end users (internal users seeking help from a ce
 - Manage the list of experts who will be on-call to receive incoming Teams group chat requests
 
 
-**Applicable scenarios:** Remote Assistance works really well for help desk scenarios. It also works well to provide quick support. Also provide centralized support to employees across the organization often distributed geographically
+**Applicable scenarios:** Remote Support works really well for help desk scenarios. It also works well to provide quick support. Also provide centralized support to employees across the organization often distributed geographically
 
 **Following are the features provided in Remote support**
-An end-user interacting in Remote Assistance:
+An end-user interacting in Remote Support:
 
 ### End User Commands :
 
 - *New Request:* An End User will be able to raise a new ticket using NewRequest Command. Once request is submitted, user will be able to withdraw,edit the same ticket also a card with request details is sent in the team which is configured as the SME team.
 
-![New-request](/Wiki/Images/new-request.png)
+![New-request](/Images/new-request.PNG)
 
-![New-request-enduser](/Wiki/Images/new-request-submitted.png)
+![New-request-enduser](/Images/new-request-submitted.PNG)
 
-![New-request-SME](/Wiki/Images/new-request-SME-card.png)
+![New-request-SME](/Images/new-request-SME-card.PNG)
 
 ### Messaging extension for end users:
-End users will be able to search and query userí own requests through the messaging extension (ME) in the personal scope This will be useful in cases of if they want to get details regarding a particular request or escalate an active request which was not acted upon for a long time. It will have tabs for 
+End users will be able to search and query user‚Äô own requests through the messaging extension (ME) in the personal scope This will be useful in cases of if they want to get details regarding a particular request or escalate an active request which was not acted upon for a long time. It will have tabs for 
  - *Active*: This tab will feature only those requests whose status is not Closed/Withdrawn 
  - *Closed* : This tab will feature only those requests whose status is not Closed/Withdrawn
 
@@ -56,7 +56,7 @@ The supported BOT commands for the app are described in this section.
 | **Bot Command** |**Bot Response**|
 |----------------|------------------------------|
 |**New Request**|EndUser will be able to create a new request.|
-|**Expert List**|Members of the expertís team will be able to manage the on-call experts list using the command  ìExpert Listî.|
+|**Expert List**|Members of the expert‚Äôs team will be able to manage the on-call experts list using the command  ‚ÄúExpert List‚Äù.|
 
 - [Solution overview](Solution-Overview)
 	- [Data stores](Data-Stores)
