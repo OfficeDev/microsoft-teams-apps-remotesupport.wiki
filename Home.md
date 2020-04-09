@@ -1,10 +1,11 @@
 Most organizations have a team of remote individuals providing support to employees across the organization often distributed geographically. Support and collaboration in such instances is often ad-hoc, sub-optimal and inefficient. Common incumbent solutions include shared email-inbox where employees send in requests; a SharePoint site where requests are submitted; calling a dedicated helpline,  email or chat based messaging systems with a dedicated point person etc.
  
-Remote Support Bot provides all end users (internal users seeking help from a central team) and easy interface (bot) right within Microsoft Teams to:
+Remote Support Bot provides all end users (internal users seeking help from a central team) an easy interface (bot) right within Microsoft Teams to:
+
 - Submit requests
 - Edit/withdraw requests
 - Notify end users about the status of their request
-- Escalate to a group chat that connects them immediately with an expert
+- Escalate to a group chat that connects them immediately with an expert allowing real time video/screen-sharing ability
 - All the requests raised or created by end users will get routed to a specific/central channel which allows the members of the channel an easy interface (a bot within their teams/channel) that:
 - Enables them to see in real-time all incoming requests with associated details
 - Ability to start an instant chat message with the requester
