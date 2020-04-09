@@ -3,9 +3,9 @@ The app uses the following data stores:
 1. Azure Storage Account
 
    * [Table] Stores the ticket information created by end user and managed by SMEs.
-   * [Table] Stores inforamtion of on call experts.
+   * [Table] Stores information of on call experts.
    * [Table] Stores card configuration details.
-   * [Table] Stores the maximun ticket id.
+   * [Table] Stores the maximum ticket id.
 
 2. Azure Search service list item index
    

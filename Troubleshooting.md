@@ -57,4 +57,4 @@ Steps to get team Id:
 
 **Didn't find your problem here?**
 
-Please, report the issue TODO[here](https://github.com/OfficeDev/microsoft-teams-<<To Do>>/issues/new)
+Please, report the issue TODO[here](https://github.com/OfficeDev/microsoft-teams-apps-remotesupport/issues/new)

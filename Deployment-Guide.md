@@ -8,7 +8,7 @@ To begin, you will need:
 	* Azure search
 	* Application Insights    
 * A team in Microsoft Teams with your group of experts. (You can add and remove team members later!)
-* A copy of the Remote support app GitHub repo (TODO: Github URL)
+* A copy of the Remote support app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-remotesupport) 
 
 ### Step 1: Register Azure AD applications
 Register two Azure AD applications in your tenant's directory: one for the bot, and another for the configuration app.

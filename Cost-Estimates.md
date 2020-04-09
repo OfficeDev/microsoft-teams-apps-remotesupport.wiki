@@ -28,13 +28,13 @@ The recommended SKUs for a production environment are:
 
 **IMPORTANT:** This is only an estimate, based on the assumptions above. Your actual costs may vary.
 
-Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on 27 December 2019, for the West US 2 region.
+Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on 08 April 2020, for the West US 2 region.
 
-Use the [Azure Pricing Calculator](https://azure.com/e/5e8ca8c90cce4e8fb6e22e0afce300f1)) to model different service tiers and usage patterns.
+Use the [Azure Pricing Calculator](https://azure.com/e/70ac9cd54e3841999610b06e019d9b68) to model different service tiers and usage patterns.
 
 Resource                                    | Tier          | Load          | Monthly price
 ---                                         | ---           | ---           | --- 
-Storage account (Table)                     | Standard_LRS  | < 1GB data, 75,000 operations | $0.05 + $0.01 = $0.06
+Storage account (Table)                     | Standard_LRS  | < 1GB data, 5,760 operations | $0.05 + $0.01 = $0.06
 Bot Channels Registration                   | F0            | N/A           | Free
 App Service Plan                            | S1            | 744 hours     | $74.40
 App Service (Messaging Extension)           | -             |               | (charged to App Service Plan) 
