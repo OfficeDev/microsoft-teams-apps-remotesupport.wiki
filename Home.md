@@ -2,26 +2,26 @@ Most organizations have a team of remote individuals providing support to employ
  
 Remote Support Bot provides all end users (internal users seeking help from a central team) an easy interface (bot) right within Microsoft Teams to:
 
-- Submit requests
+- Submit requests for support
 - Edit/withdraw requests
 - Notify end users about the status of their request
 - Escalate to a group chat that connects them immediately with an expert allowing real time video/screen-sharing ability
-- All the requests raised or created by end users will get routed to a specific/central channel which allows the members of the channel an easy interface (a bot within their teams/channel) that:
-- Enables them to see in real-time all incoming requests with associated details
-- Ability to start an instant chat message with the requester
-- Ability to receive and act upon an incoming Teams group chat from the remote requester
-- Ability to manage incoming requests within the central team (lightweight ticketing)
+- Route incoming requests in real-time to a specific/Teams channel which allows the members of the channel an easy interface (a bot within their teams/channel) to:
+- See in real-time all incoming requests with associated details
+- Start an instant chat or video call with the requester
+- Receive and act upon an incoming Teams group chat from the remote requester
+- Manage incoming requests within the central team (lightweight ticketing)
 - Manage the list of experts who will be on-call to receive incoming Teams group chat requests
 
 
-**Applicable scenarios:** Remote Support works really well for help desk scenarios. It also works well to provide quick support. Also provide centralized support to employees across the organization often distributed geographically
+**Applicable scenarios:** Remote Support works really well for help desk and support scenarios where there is no formal solution available. It also works well to provide urgent assistance. 
 
 **Following are the features provided in Remote support**
 An end-user interacting in Remote Support:
 
 ### End User Commands :
 
-- *New Request:* An End User will be able to raise a new ticket using New request Command. Once request is submitted, user will be able to withdraw,edit the same ticket also a card with request details is sent in the team which is configured as the SME team.
+- *New Request:* An End User will be able to raise a new ticket using New request Command. Once request is submitted, user will be able to withdraw or edit the same ticket. 
 
 [[/Images/new-request.png|New request]]
 
@@ -36,15 +36,15 @@ End users will be able to search and query user’ own requests through the mess
 
 [[/Images/messaging-extension.png|Remote support messaging extension]]
 
-### Messaging extension for SME:
-SME users will be able to search and query requests through the messaging extension (ME). It will have tabs for 
+### Messaging extension for Support Professionals:
+Support Professionals will be able to search and query requests through the messaging extension (ME). It will have tabs for 
 -  *Urgent:* This tab will feature only those requests whose severity is Urgent
 - *Assigned:* This tab will feature all requests whose status is marked as Assigned.
 - *Unassigned:* This tab will feature all requests whose status is marked as Unassigned.
 
-### Expert team commands :
+### Support team commands :
 
-- *Expert List* : Using this command,Expert Team will be able to see and manage on call Expert Team. Members who are a part of on-call experts list will be added to group chats for requests that have been escalated by end users.
+- *Expert List* : Using this command, Support Team will be able to see and manage on call experts list. Members who are a part of on-call experts list will be added to group chats for requests that have been escalated by end users.
 
 [[/Images/messaging-extension.png|Remote support messaging extension]]
 
