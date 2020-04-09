@@ -14,7 +14,7 @@ Remote Support Bot provides all end users (internal users seeking help from a ce
 - Manage the list of experts who will be on-call to receive incoming Teams group chat requests
 
 
-**Applicable scenarios:** Remote Support works really well for help desk and support scenarios where there is no formal solution available. It also works well to provide urgent assistance. 
+**Applicable scenarios:** Remote Support works really well for help desk and support scenarios where there is no formal solution available. It also works well to provide mobile-first urgent assistance. 
 
 **Following are the features provided in Remote support**
 An end-user interacting in Remote Support:
