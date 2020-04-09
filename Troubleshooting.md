@@ -1,6 +1,4 @@
-# General template issues
-
-### **Generic possible issues**
+### Generic possible issues
 
 There are certain issues that can arise that are common to many of the app templates. Please check TODO [here](https://github.com/OfficeDev/microsoft-teams-stickers-app/wiki/Troubleshooting) for reference to these.
   
