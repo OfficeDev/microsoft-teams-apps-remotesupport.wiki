@@ -23,18 +23,18 @@ An end-user interacting in Remote Support:
 
 - *New Request:* An End User will be able to raise a new ticket using New request Command. Once request is submitted, user will be able to withdraw,edit the same ticket also a card with request details is sent in the team which is configured as the SME team.
 
-![New-request](/Images/new-request.PNG)
+[[/Images/new-request.png|New request]]
 
-![New-request-enduser](/Images/new-request-submitted.PNG)
+[[/Images/new-request-submitted.png|New request submit]]
 
-![New-request-SME](/Images/new-request-SME-card.PNG)
+[[/Images/new-request-SME-card.png|New request SME card]]
 
 ### Messaging extension for end users:
 End users will be able to search and query user’ own requests through the messaging extension (ME) in the personal scope This will be useful in cases of if they want to get details regarding a particular request or escalate an active request which was not acted upon for a long time. It will have tabs for 
  - *Active*: This tab will feature only those requests whose status is not Closed/Withdrawn 
  - *Closed* : This tab will feature only those requests whose status is not Closed/Withdrawn
 
-![messaging-extension](/Wiki/Images/messaging-extension.png)
+[[/Images/messaging-extension.png|Remote support messaging extension]]
 
 ### Messaging extension for SME:
 SME users will be able to search and query requests through the messaging extension (ME). It will have tabs for 
@@ -46,9 +46,9 @@ SME users will be able to search and query requests through the messaging extens
 
 - *Expert List* : Using this command,Expert Team will be able to see and manage on call Expert Team. Members who are a part of on-call experts list will be added to group chats for requests that have been escalated by end users.
 
-![groupchat](/Wiki/Images/messaging-extension.png)
+[[/Images/messaging-extension.png|Remote support messaging extension]]
 
-### **Bot Commands**
+### Bot Commands
 The supported BOT commands for the app are described in this section.
 
 | **Bot Command** |**Bot Response**|
