@@ -1,4 +1,4 @@
-  TODO![architecture-overview](/Wiki/Images/architecture_overview.png)
+[[/Images/architecture_overview.png|Remote support architecture diagram]]
 
 The **Remote support** application has the following main components:
 
