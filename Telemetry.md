@@ -63,7 +63,7 @@ traces
 | where timestamp >= ago(30d)
 ```
 
-![trace_example](/Wiki/Images/trace_example.png)
+[[/Images/trace_example.png|troubleshooting guide]]
 
 *Application Insights Log Levels:*
 - **Trace = 0** : Logs that contain the most detailed messages. These messages may contain sensitive application data. These messages are disabled by default and should never be enabled in a production environment.
