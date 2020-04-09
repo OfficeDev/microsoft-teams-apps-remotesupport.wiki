@@ -13,8 +13,8 @@ The app uses the following data stores:
 
  All these resources are created in your Azure subscription. None are hosted directly by Microsoft.
 
-# Storage account
-## TicketDetail Table
+## Storage account
+### TicketDetail Table
 The **TicketInfo** table stores data about the ticket information created by end user and managed by SMEs. Each row in the table has the following columns:
 
 |Attribute | Comment|
@@ -48,7 +48,7 @@ The **TicketInfo** table stores data about the ticket information created by end
 |AdditionalProperties|The ticket additional properties.|
 |CardId|The new card Id.|
 
-## OnCallSupportDetail table
+### OnCallSupportDetail table
 
 |Attribute | Comment|
 |-----------|---------
@@ -59,7 +59,7 @@ The **TicketInfo** table stores data about the ticket information created by end
 |ModifiedByObjectId|The AAD Object id of the SME user who recently updated on call experts.|
 |ModifiedOn|The date time on which on call experts list was updated.|
 
-## CardConfiguration table
+### CardConfiguration table
 |Attribute | Comment|
 |-----------|---------
 |Partition Key|This represents the partition key of the azure storage table - Constant - "Card".|
@@ -71,7 +71,7 @@ The **TicketInfo** table stores data about the ticket information created by end
 |CreatedByObjectId|The Azure Active Directory objectId of user who created ticket.
 |CardTemplate|adaptive card items json properties.|
 
-## TicketIdGenerator table
+### TicketIdGenerator table
 |Attribute | Comment|
 |-----------|---------
 |Partition Key|This represents the partition key of the azure storage table - Constant - "TicketIdGeneratorPartitionKey".|
