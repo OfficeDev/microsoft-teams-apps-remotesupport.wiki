@@ -20,17 +20,17 @@ Register two Azure AD applications in your tenant's directory: one for the bot, 
 	2. **Supported account types**: Select "Accounts in any organizational directory"
 	3. Leave the "Redirect URL" field blank.
 
-![Azure AD app registration page](/Wiki/Images/multitenant_app_creation.png)
+[[/Images/multitenant_app_creation.png|Multi tenant selection in app registration portal]]
 
 3. Click on the "Register" button.
 
 4. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-![Azure AD app overview page](/Wiki/Images/multitenant_app_overview.png)
+[[/Images/multitenant_app_overview.png| App registration overview page]]
 
 5. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select an expiry time. Click "Add".
 
-![Azure AD app overview page](/Wiki/Images/multitenant_app_secret.png)
+[[Images/multitenant_app_secret.png| App registration secret overview page]]
 
 6. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -113,7 +113,7 @@ Create two Teams app packages: one for end-users to install personally, and one 
 * Name this package `remotesupport-enduser.zip`, so you know that this is the app for end-users.
 * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 
-![Manifest](/Wiki/Images/file-explorer.png)
+[[/Images/file-explorer.png|Manifest file in windows explorer]]
 
 7. Delete the `manifest.json` file.
 
@@ -122,7 +122,7 @@ Repeat the steps above but with the file `Manifest\manifest_sme.json`. Name the 
 1. If your tenant has sideloading apps enabled, you can install your app by following the instructions
 TODO[here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 
-2. You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See TODO[here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
+2. You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
 
 3. Install the experts app (the `remotesupport-experts.zip` package) to your team of subject-matter experts.
 
