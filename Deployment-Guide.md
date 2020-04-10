@@ -1,4 +1,3 @@
-# Deployment Guide
 To begin, you will need: 
 * An Azure subscription where you can create the following kind of resources:
 	* App service
