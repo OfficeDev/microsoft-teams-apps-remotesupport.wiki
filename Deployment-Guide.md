@@ -10,7 +10,7 @@ To begin, you will need:
 * A copy of the Remote support app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-remotesupport) 
 
 ### Step 1: Register Azure AD applications
-Register two Azure AD applications in your tenant's directory: one for the bot, and another for the configuration app.
+Register an Azure AD application in your tenant's directory.
 
 1. Log in to the Azure Portal for your subscription, and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
 
@@ -58,7 +58,7 @@ We recommend that you copy these values into a text file, using an application l
 * Azure Search
 
 5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
-* The app service names `[Base Resource Name]`, `[Base Resource Name]-config`, must be available. For example, if you select `contosoremotesupport` as the base name, the names `contosoremotesupport`, and `contosoremotesupport-config` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
+* The app service names `[Base Resource Name]` must be available (not taken); otherwise, the deployment will fail with a conflict error.
 * Remember the base resource name that you selected. We will need it later.
 
 6. Fill in the various IDs in the template:
@@ -84,7 +84,6 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 1. Once the deployment has finished, you would be directed to a page that has the following fields:
 * botId - This is the Microsoft Application ID for the Remote support bot.
 * appDomain - This is the base domain for the Remote support Bot.
-* configurationAppUrl - This is the URL for the configuration web application.
 
 ### Step 3: Create the Teams app packages
 
