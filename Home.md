@@ -27,14 +27,12 @@ An end-user interacting in Remote Support:
 
 [[/Images/new-request-submitted.png|New request submit]]
 
-[[/Images/new-request-SME-card.png|New request SME card]]
-
 ### Messaging extension for end users:
 End users will be able to search and query user’ own requests through the messaging extension (ME) in the personal scope This will be useful in cases of if they want to get details regarding a particular request or escalate an active request which was not acted upon for a long time. It will have tabs for 
  - *Active*: This tab will feature only those requests whose status is not Closed/Withdrawn 
  - *Closed* : This tab will feature only those requests whose status is not Closed/Withdrawn
 
-[[/Images/messaging-extension.png|Remote support messaging extension]]
+[[/Images/messaging-extension.jpg|Remote support messaging extension]]
 
 ### Messaging extension for Support Professionals:
 Support Professionals will be able to search and query requests through the messaging extension (ME). It will have tabs for 
@@ -46,7 +44,7 @@ Support Professionals will be able to search and query requests through the mess
 
 - *Expert List* : Using this command, Support Team will be able to see and manage on call experts list. Members who are a part of on-call experts list will be added to group chats for requests that have been escalated by end users.
 
-[[/Images/messaging-extension.png|Remote support messaging extension]]
+[[/Images/messaging-extension.jpg|Remote support messaging extension]]
 
 ### Bot Commands
 The supported BOT commands for the app are described in this section.
