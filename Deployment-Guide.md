@@ -95,7 +95,6 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 * botId - This is the Microsoft Application ID for the Remote support bot.
 * appDomain - This is the base domain for the Remote support Bot.
-* configurationAppUrl - This is the URL for the configuration web application.
  
   [[/Images/output.png|Deploy to Azure]]
 
